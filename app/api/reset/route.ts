@@ -1,0 +1,2 @@
+import { apiError, assertRevision, body, initialState, json, loadWorkspace, saveWorkspace } from '../workspace';
+export async function POST(request:Request){try{const input=await body(request);if(input.confirm!==true)throw Object.assign(new Error('Confirm the reset before continuing.'),{status:400});const{revision}=await loadWorkspace();assertRevision(input.expectedRevision,revision);return json(await saveWorkspace(initialState(),revision,'workspace_reset','festival'));}catch(e){return apiError(e);}}

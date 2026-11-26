@@ -1,0 +1,914 @@
+{
+  "meta": {
+    "title": "CampusFest Growth Center",
+    "author": "Prem R",
+    "challenge": "A — Attendee Growth",
+    "city": "Chennai",
+    "assignment_due": "2026-11-28",
+    "planning_event_name": "CampusFest Chennai — planning simulation",
+    "planning_event_start": "2027-02-13T10:00:00+05:30",
+    "planning_event_end": "2027-02-14T20:00:00+05:30",
+    "campaign_start": "2026-12-30",
+    "campaign_end": "2027-02-12",
+    "campaign_days": 45,
+    "timezone": "Asia/Kolkata",
+    "all_future_campaign_results": "assumptions, not completed or observed results"
+  },
+  "city_rationale": "Chennai offers concrete proposed college-group access routes: CEG Arts Society and Tech Forum, Loyola performing-arts and debating/quiz clubs, and MCC student associations with staff advisers. Their official pages document organisations, not partnerships, member access or conversion. A useful programme, known group and clear arrival plan are hypotheses to test; programme, entry price, calendar, permissions and venue capacity must pass before launch.",
+  "sources": [
+    {
+      "id": "DATA",
+      "kind": "provided_synthetic_workbook",
+      "title": "Attendee Dataset.xlsx",
+      "path": "/data/original-attendee-dataset.xlsx",
+      "as_of": "2025-04-20T23:59:59+05:30",
+      "sheets": [
+        "Read me",
+        "Field guide",
+        "Targets",
+        "Campaigns",
+        "Daily Marketing",
+        "People",
+        "Registrations",
+        "Registration History",
+        "Check-ins",
+        "Interest and Engagement"
+      ],
+      "use": "Historical baseline, metric definitions and calibration. This is synthetic data, not real Chennai market evidence."
+    },
+    {
+      "id": "CHENNAI",
+      "kind": "primary_public_source",
+      "title": "Chennai District: Colleges/Universities",
+      "url": "https://chennai.nic.in/public-utility-category/colleges/",
+      "accessed": "2026-11-26",
+      "fact": "The district government directory lists Chennai institutions including Anna University in Guindy and University of Madras in Chepauk.",
+      "use": "Supports a concrete local college-outreach starting point. Does not establish our audience size, partnership access or conversion."
+    },
+    {
+      "id": "FESTIVAL",
+      "kind": "primary_public_source",
+      "title": "PIB: Saarang returns to IIT Madras from 8–12 Jan 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211817&lang=1&reg=6",
+      "published": "2026-01-06",
+      "accessed": "2026-11-26",
+      "fact": "The official release describes a Chennai student-run cultural festival with inter-college competitions and a revived college championship.",
+      "use": "Supports the relevance of clubs, college teams and group attendance in Chennai. Its expected footfall is not used as unique people or as an attainable audience for this project."
+    },
+    {
+      "id": "IITM",
+      "kind": "primary_public_source",
+      "title": "IIT Madras: Campus Festivals",
+      "url": "https://www.iitm.ac.in/campus-life/campus-festivals",
+      "accessed": "2026-11-26",
+      "fact": "IIT Madras describes both Shaastra and Saarang as student festival ecosystems with competitions and workshops.",
+      "use": "Context for audience interests only. No affiliation with IIT Madras is claimed."
+    },
+    {
+      "id": "CEG_CLUBS",
+      "kind": "primary_public_source",
+      "title": "CEG: Clubs and Societies",
+      "url": "https://ceg.annauniv.edu/clubs.html",
+      "accessed": "2026-11-26",
+      "fact": "The undated official page lists the Arts Society, CEG Tech Forum and faculty-guided student organisations.",
+      "use": "Specific proposed club and faculty-adviser routes to approach; no partnership, member-count or contact-permission claim."
+    },
+    {
+      "id": "LOYOLA_CLUBS",
+      "kind": "primary_public_source",
+      "title": "Loyola College: Clubs",
+      "url": "https://www.loyolacollege.edu/clubs/home",
+      "accessed": "2026-11-26",
+      "fact": "The undated official page lists the Loyola Club of Performing Arts, debating/quiz societies and Photography Club.",
+      "use": "A proposed shortlist based on programme relevance; public listing does not establish current membership size or access."
+    },
+    {
+      "id": "MCC_UNION",
+      "kind": "primary_public_source",
+      "title": "MCC: College Union Society",
+      "url": "https://mcc.edu.in/college-union-society/",
+      "accessed": "2026-11-26",
+      "fact": "The undated official page describes student office-bearers, staff advisers and inter-collegiate activities.",
+      "use": "A proposed permission route through associations and advisers; no agreement or distribution access is claimed."
+    }
+  ],
+  "audience_assumptions": {
+    "initial_target_campuses": 20,
+    "target_clubs": 40,
+    "ambassadors": 20,
+    "assumed_addressable_students": 20000,
+    "addressable_method": "Planning assumption: 20 campus clusters x 1,000 eligible students. Confirm rosters, overlap and permissions before launch. Named proposed routes are CEG Arts Society/Tech Forum, Loyola clubs and MCC associations; none is a booked partner.",
+    "base_estimated_unique_reach": 16000,
+    "stretch_estimated_unique_reach": 18000,
+    "reach_method": "Base assumes 80% of the addressable pool reachable; stretch 90%. Campaign exposures and daily platform reach are not summed as unique people. These estimates require an overlap-adjusted outreach roster.",
+    "base_reach_to_identified_rate": 0.25,
+    "stretch_reach_to_identified_rate": 0.25,
+    "prioritized_segments": [
+      "Students in cultural/technical clubs with a captain: base 1,100 identified prospects through 40 active clubs, with a coordinated programme and group plan.",
+      "Genuinely new friends of registered students: base 900 identified prospects assumes 600 eligible registered seeds x 50% active x 3 new friends; the pilot starts at 300 eligible seeds.",
+      "Students reached through active campus representatives: base 1,460 identified prospects and 1,000 initial registrations; the ramp assumes 80 active rep-weeks x 12.5 registrations."
+    ],
+    "secondary_segments": [
+      "People actively seeking festival information",
+      "Eligible student community-group members"
+    ],
+    "deprioritized_segments": [
+      "Broad untargeted paid audiences",
+      "Large creator deals without verified conversion evidence"
+    ],
+    "base_growth_vs_retained_identified_prospects": 0.9512195121951219,
+    "retained_channel_growth_note": "Removing Paid Social and Creator Partners leaves 3,500 - 960 - 490 = 2,050 historical identified prospects in retained channels. The base 4,000 requires 95.1% growth in that retained prospect base; campus access and throughput must validate it. Retained channels also produced 1,410 attendees from 1,770 registrants, or 79.66% show-up (79.7% rounded). The base tests 75% after expansion; historical mix supports a hypothesis, not causal lift or proof of volume."
+  },
+  "constraints": {
+    "marketing_budget_ceiling_inr": 300000,
+    "budget_scope": "Marketing and conversion only. Event production, venue rental, security and performers are assumed separately funded and are not modeled.",
+    "core_team_people": 5,
+    "core_team_hours_per_week": 40,
+    "ambassadors": 20,
+    "ambassador_hours_per_week_each": 3,
+    "unique_external_visitor_ceiling": 3200,
+    "daily_unique_external_visitor_ceiling": 2200,
+    "capacity_status": "Planning ceilings of 3,200 unique external visitors across the event and 2,200 unique external visitors per day, subject to venue validation. These measure actual attendance, not cumulative issued passes or repeat gate scans. Use date-specific confirmations, waitlists and admission controls; registration does not guarantee entry. Walk-ins use remaining capacity. Concurrent occupancy and entry windows require separate validation.",
+    "time_limit_days": 45,
+    "ticket_price": "Unspecified. Validate entry price and willingness to attend the approved programme before launch; no free-admission assumption is made. A changed offer or price requires reforecasting, even though attendance rather than revenue is the objective.",
+    "dependency_gates": [
+      "Before any pilot at D-45 (30 December 2026), validate programme, entry price, calendar, campus permissions and venue/day capacity; delay launch or revise the forecast if prerequisites fail.",
+      "D-35 (9 January 2027) is an early pace check; referral launch requires at least 300 eligible registered referrers. It is not the completed 14-day club/representative review.",
+      "D-31 (13 January 2027) is the first full 14-day club/representative review, conditional on the minimum sample, economic and quality gates.",
+      "Release reserve only when channel tests meet thresholds; more reserve alone does not create the stretch conversion or productivity gains.",
+      "Respect contact eligibility and opt-outs; essential group information is identical across holdout arms and the extra private intervention is randomized. No actual external messages are sent by the demo."
+    ]
+  },
+  "historical": {
+    "date": "2025-04-20",
+    "target": {
+      "effective_at": "2025-03-15 09:00:00",
+      "identified_external_people_goal": 3600,
+      "registration_goal": 3200,
+      "unique_external_visitors_goal": 2200,
+      "marketing_budget_inr": 300000,
+      "target_version": "Attendee revised plan"
+    },
+    "identifiedExternal": 3625,
+    "campaignIdentified": 3500,
+    "externalRegistrants": 2800,
+    "uniqueVerifiedExternalAttendees": 2050,
+    "registeredAttendees": 1925,
+    "unregisteredAttendees": 125,
+    "validAdmissionEvents": 3250,
+    "status": {
+      "confirmed": 2500,
+      "cancelled": 183,
+      "waitlisted": 88,
+      "interested": 29
+    },
+    "spend": 274000,
+    "showRate": 0.6875,
+    "campaignCostPerAttendee": 142.33766233766235,
+    "blendedSpendPerAttendee": 133.65853658536585,
+    "channels": [
+      {
+        "id": "C01",
+        "campaign": "Campus Ambassadors",
+        "identified": 600,
+        "registrants": 520,
+        "attendees": 390,
+        "spend": 42000,
+        "registrationRate": 0.8666666666666667,
+        "showRate": 0.75,
+        "costPerRegistration": 80.76923076923077,
+        "costPerAttendee": 107.6923076923077,
+        "status": {
+          "confirmed": 480,
+          "cancelled": 23,
+          "waitlisted": 13,
+          "interested": 4
+        }
+      },
+      {
+        "id": "C02",
+        "campaign": "Paid Social",
+        "identified": 960,
+        "registrants": 680,
+        "attendees": 340,
+        "spend": 93000,
+        "registrationRate": 0.7083333333333334,
+        "showRate": 0.5,
+        "costPerRegistration": 136.76470588235293,
+        "costPerAttendee": 273.52941176470586,
+        "status": {
+          "confirmed": 580,
+          "cancelled": 60,
+          "waitlisted": 30,
+          "interested": 10
+        }
+      },
+      {
+        "id": "C03",
+        "campaign": "Creator Partners",
+        "identified": 490,
+        "registrants": 350,
+        "attendees": 175,
+        "spend": 59000,
+        "registrationRate": 0.7142857142857143,
+        "showRate": 0.5,
+        "costPerRegistration": 168.57142857142858,
+        "costPerAttendee": 337.14285714285717,
+        "status": {
+          "confirmed": 290,
+          "cancelled": 36,
+          "waitlisted": 18,
+          "interested": 6
+        }
+      },
+      {
+        "id": "C04",
+        "campaign": "College Partnerships",
+        "identified": 500,
+        "registrants": 450,
+        "attendees": 385,
+        "spend": 31000,
+        "registrationRate": 0.9,
+        "showRate": 0.8555555555555555,
+        "costPerRegistration": 68.88888888888889,
+        "costPerAttendee": 80.51948051948052,
+        "status": {
+          "confirmed": 420,
+          "cancelled": 18,
+          "waitlisted": 9,
+          "interested": 3
+        }
+      },
+      {
+        "id": "C05",
+        "campaign": "Student Referrals",
+        "identified": 410,
+        "registrants": 350,
+        "attendees": 275,
+        "spend": 19000,
+        "registrationRate": 0.8536585365853658,
+        "showRate": 0.7857142857142857,
+        "costPerRegistration": 54.285714285714285,
+        "costPerAttendee": 69.0909090909091,
+        "status": {
+          "confirmed": 320,
+          "cancelled": 18,
+          "waitlisted": 9,
+          "interested": 3
+        }
+      },
+      {
+        "id": "C06",
+        "campaign": "Organic Search",
+        "identified": 290,
+        "registrants": 250,
+        "attendees": 195,
+        "spend": 14000,
+        "registrationRate": 0.8620689655172413,
+        "showRate": 0.78,
+        "costPerRegistration": 56,
+        "costPerAttendee": 71.7948717948718,
+        "status": {
+          "confirmed": 225,
+          "cancelled": 17,
+          "waitlisted": 6,
+          "interested": 2
+        }
+      },
+      {
+        "id": "C07",
+        "campaign": "Community Groups",
+        "identified": 250,
+        "registrants": 200,
+        "attendees": 165,
+        "spend": 16000,
+        "registrationRate": 0.8,
+        "showRate": 0.825,
+        "costPerRegistration": 80,
+        "costPerAttendee": 96.96969696969697,
+        "status": {
+          "confirmed": 185,
+          "cancelled": 11,
+          "waitlisted": 3,
+          "interested": 1
+        }
+      }
+    ]
+  },
+  "historical_findings": {
+    "paid_creator_spend_inr": 152000,
+    "paid_creator_spend_share": 0.5547445255474452,
+    "paid_creator_attributed_attendees": 515,
+    "paid_creator_attendance_share": 0.2675324675324675,
+    "confirmed_nonattendees": 575,
+    "nonregistrant_prospects": 700,
+    "nonregistrants_with_optout": 160,
+    "unregistered_form_starters_without_recorded_optout": 115,
+    "retained_channel_identified_prospects": 2050
+  },
+  "base_budgets_inr": {
+    "College partnerships": 75000,
+    "Student referrals": 50000,
+    "Campus ambassadors": 65000,
+    "Registration completion": 20000,
+    "Attendance activation": 40000,
+    "Organic search maintenance": 14000,
+    "Community group maintenance": 16000,
+    "Uncommitted reserve": 20000
+  },
+  "stretch_budgets_inr": {
+    "College partnerships": 85000,
+    "Student referrals": 60000,
+    "Campus ambassadors": 65000,
+    "Registration completion": 20000,
+    "Attendance activation": 40000,
+    "Organic search maintenance": 14000,
+    "Community group maintenance": 16000,
+    "Uncommitted reserve": 0
+  },
+  "scenarios": {
+    "base": {
+      "estimated_unique_reach": 16000,
+      "identified_prospects": 4000,
+      "initial_registrations": 3100,
+      "incremental_recovered_registrations": 100,
+      "registrations": 3200,
+      "direct_attendees_before_overlays": 2210,
+      "recovery_attendees": 70,
+      "activation_attendees": 120,
+      "registered_attendees": 2400,
+      "walkins": 100,
+      "total_attendees": 2500,
+      "identified_to_registration_rate": 0.8,
+      "registration_to_attendance_rate": 0.75,
+      "budget_ceiling_inr": 300000,
+      "spend_per_total_attendee_at_ceiling_inr": 120.0,
+      "spend_per_registered_attendee_at_ceiling_inr": 125.0,
+      "growth_vs_history": 0.2195121951219512
+    },
+    "stretch": {
+      "estimated_unique_reach": 18000,
+      "identified_prospects": 4500,
+      "initial_registrations": 3450,
+      "incremental_recovered_registrations": 150,
+      "registrations": 3600,
+      "direct_attendees_before_overlays": 2600,
+      "recovery_attendees": 120,
+      "activation_attendees": 160,
+      "registered_attendees": 2880,
+      "walkins": 120,
+      "total_attendees": 3000,
+      "identified_to_registration_rate": 0.8,
+      "registration_to_attendance_rate": 0.8,
+      "budget_ceiling_inr": 300000,
+      "spend_per_total_attendee_at_ceiling_inr": 100.0,
+      "spend_per_registered_attendee_at_ceiling_inr": 104.16666666666667,
+      "growth_vs_history": 0.46341463414634143
+    }
+  },
+  "channel_plan": [
+    {
+      "campaign_id": "C04",
+      "campaign": "College Partnerships",
+      "base_identified": 1100,
+      "base_initial_registrations": 925,
+      "base_direct_attendees": 750,
+      "stretch_identified": 1250,
+      "stretch_initial_registrations": 1100,
+      "stretch_direct_attendees": 900,
+      "base_recovery_registrations": 10,
+      "stretch_recovery_registrations": 20,
+      "base_recovery_attendees": 6,
+      "stretch_recovery_attendees": 14,
+      "base_activation_attendees": 20,
+      "stretch_activation_attendees": 40,
+      "base_final_registrations": 935,
+      "base_final_attendees": 776,
+      "stretch_final_registrations": 1120,
+      "stretch_final_attendees": 954
+    },
+    {
+      "campaign_id": "C05",
+      "campaign": "Student Referrals",
+      "base_identified": 900,
+      "base_initial_registrations": 725,
+      "base_direct_attendees": 550,
+      "stretch_identified": 1050,
+      "stretch_initial_registrations": 850,
+      "stretch_direct_attendees": 700,
+      "base_recovery_registrations": 15,
+      "stretch_recovery_registrations": 30,
+      "base_recovery_attendees": 10,
+      "stretch_recovery_attendees": 24,
+      "base_activation_attendees": 20,
+      "stretch_activation_attendees": 30,
+      "base_final_registrations": 740,
+      "base_final_attendees": 580,
+      "stretch_final_registrations": 880,
+      "stretch_final_attendees": 754
+    },
+    {
+      "campaign_id": "C01",
+      "campaign": "Campus Ambassadors",
+      "base_identified": 1460,
+      "base_initial_registrations": 1000,
+      "base_direct_attendees": 550,
+      "stretch_identified": 1660,
+      "stretch_initial_registrations": 1050,
+      "stretch_direct_attendees": 640,
+      "base_recovery_registrations": 75,
+      "stretch_recovery_registrations": 100,
+      "base_recovery_attendees": 54,
+      "stretch_recovery_attendees": 82,
+      "base_activation_attendees": 80,
+      "stretch_activation_attendees": 90,
+      "base_final_registrations": 1075,
+      "base_final_attendees": 684,
+      "stretch_final_registrations": 1150,
+      "stretch_final_attendees": 812
+    },
+    {
+      "campaign_id": "C06",
+      "campaign": "Organic Search",
+      "base_identified": 290,
+      "base_initial_registrations": 250,
+      "base_direct_attendees": 195,
+      "stretch_identified": 290,
+      "stretch_initial_registrations": 250,
+      "stretch_direct_attendees": 195,
+      "base_recovery_registrations": 0,
+      "stretch_recovery_registrations": 0,
+      "base_recovery_attendees": 0,
+      "stretch_recovery_attendees": 0,
+      "base_activation_attendees": 0,
+      "stretch_activation_attendees": 0,
+      "base_final_registrations": 250,
+      "base_final_attendees": 195,
+      "stretch_final_registrations": 250,
+      "stretch_final_attendees": 195
+    },
+    {
+      "campaign_id": "C07",
+      "campaign": "Community Groups",
+      "base_identified": 250,
+      "base_initial_registrations": 200,
+      "base_direct_attendees": 165,
+      "stretch_identified": 250,
+      "stretch_initial_registrations": 200,
+      "stretch_direct_attendees": 165,
+      "base_recovery_registrations": 0,
+      "stretch_recovery_registrations": 0,
+      "base_recovery_attendees": 0,
+      "stretch_recovery_attendees": 0,
+      "base_activation_attendees": 0,
+      "stretch_activation_attendees": 0,
+      "base_final_registrations": 200,
+      "base_final_attendees": 165,
+      "stretch_final_registrations": 200,
+      "stretch_final_attendees": 165
+    }
+  ],
+  "strategies": [
+    {
+      "id": "S01",
+      "rank": 1,
+      "name": "College partnerships",
+      "campaign_ids": [
+        "C04"
+      ],
+      "owner_role": "Partnership lead",
+      "concept": "Club captain plan: provide a programme shortlist, group itinerary, registration link and attendance roster. Give planning help; receive approved invitations and accountable coordination. The programme and access require validation.",
+      "why": "Historical partnerships produced 385 attendees at ₹80.52 each, with 85.6% of registrants attending. Group coordination is a testable mechanism, not a proven explanation.",
+      "budget_inr": 75000,
+      "pilot_budget_inr": 15000,
+      "stretch_budget_inr": 85000,
+      "base_incremental_attendees": 365,
+      "stretch_incremental_attendees": 515,
+      "contribution_math": "750 base direct attendees minus 385 historical =365. Stretch 900 minus 385 =515. Cross-campaign recovery and activation lift are credited separately.",
+      "confidence": 0.8,
+      "priority_score": 3.8933,
+      "resources": "One lead, 8 hours/week, plus captains. Target 40 ACTIVE clubs across 20 campuses, not merely 40 signed clubs. Base averages per active club: 1,100 / 40 = 27.5 identified prospects, 925 / 40 = 23.125 initial registrations and 750 / 40 = 18.75 direct attendees.",
+      "window": "D-45 to D-7, after launch prerequisites pass; 14-day pilot begins with 8 clubs, D-35 interim check and D-31 first full review",
+      "critical_variables": [
+        "Club activation",
+        "Distinct registrations per club",
+        "Group attendance intent",
+        "Marginal acquisition cost"
+      ],
+      "test": "Start with 8 clubs across 4 campuses. Review after 14 days and at least 100 valid external registrations. This is a minimum sample, not a delivery target; the economic and club-activation gates must also pass.",
+      "scale": "At least 4 clubs produce 20 valid external registrations each; latest confirmation rate≥80%; projected direct cost per attendee≤₹110 using 75% show-up assumption.",
+      "change": "If clubs sign up but fewer than 50% generate registrations, replace generic promotion with a captain-led programme and registration session.",
+      "stop": "Stop new incentives for clubs with fewer than 5 valid registrations after 14 days; stop expansion if projected direct CPA>₹150 after 100 valid registrations.",
+      "early_signal": "Active clubs and registration throughput, not signed club names alone.",
+      "risk": "The best clubs saturate early; one student belongs to multiple clubs.",
+      "response": "Use stable person IDs and fixed acquisition attribution. Keep replacement clubs available and reforecast if the active roster misses plan. If only half of signed clubs activate, 40 signed clubs yield 20 active: secure more approved groups or lower the target.",
+      "pilot_budget_kind": "maximum_authorized_cost"
+    },
+    {
+      "id": "S02",
+      "rank": 2,
+      "name": "Student referrals",
+      "campaign_ids": [
+        "C05"
+      ],
+      "owner_role": "Referral lead",
+      "concept": "Verified friend invite: bring a genuinely new external friend and pay the assumed INR 50 reward only after verified admission. Cap rewards and block self-referrals, duplicate identities and existing prospects.",
+      "why": "Historical referrals produced 275 attendees at ₹69.09 each. Attendance-based rewards align the incentive with the assignment outcome.",
+      "budget_inr": 50000,
+      "pilot_budget_inr": 10000,
+      "stretch_budget_inr": 60000,
+      "base_incremental_attendees": 275,
+      "stretch_incremental_attendees": 425,
+      "contribution_math": "550 base direct attendees minus 275 historical =275. Stretch 700 minus 275 =425.",
+      "confidence": 0.7,
+      "priority_score": 3.85,
+      "resources": "One lead, 6 hours/week; seed only existing eligible registrants. Base operating assumption: 600 eligible registered referrers x 50% active x 3 genuinely new identified friends = 900 prospects, supporting 725 initial registrations and 550 direct attendees. Existing seeds are not additional acquisitions. The INR 50 reward, setup, support and fraud allowance remain within the budget.",
+      "window": "D-35 to D-1; launch the 7-day pilot only after the first 300 eligible registered referrers exist",
+      "critical_variables": [
+        "Qualified invitations",
+        "Distinct new people",
+        "Registration completion",
+        "Fraud and duplicate rates"
+      ],
+      "test": "Pilot with 300 eligible referrers. Review after 7 days and at least 100 valid referred registrations. The minimum sample and economic gate must both pass; include expected unpaid rewards in projected cost.",
+      "scale": "Referred registration completion≥75%, duplicate/fraud rate<2%, projected direct CPA≤₹105 using conservative 75% attendance.",
+      "change": "If invitation volume is high but completion<60%, test a clearer event-specific invite and shorter registration flow.",
+      "stop": "Stop a referral source if fraud/duplicates>5%; stop expansion if projected direct CPA>₹140 after 100 valid registrations.",
+      "early_signal": "Active share, genuinely new identified friends per active referrer, qualified registrations, overlap and unpaid reward liability. Pilot results must validate the larger 600-seed rollout.",
+      "risk": "Referrals claim people already acquired through clubs or ambassadors.",
+      "response": "A new person can have one acquisition owner. Existing people are engagement assists, not additional acquisitions. Pay only for eligible unique attendance.",
+      "pilot_budget_kind": "maximum_authorized_cost"
+    },
+    {
+      "id": "S03",
+      "rank": 3,
+      "name": "Campus ambassadors",
+      "campaign_ids": [
+        "C01"
+      ],
+      "owner_role": "Ambassador lead",
+      "concept": "Campus signup clinic: train representatives to run programme-specific outreach and registration-help sessions, with tracked links and distinct acquisition cohorts.",
+      "why": "Ambassadors delivered the largest historical attendance volume, 390 people, at ₹107.69 per attendee. The forecast uses a worse direct CPA to allow for scaling friction.",
+      "budget_inr": 65000,
+      "pilot_budget_inr": 15000,
+      "stretch_budget_inr": 65000,
+      "base_incremental_attendees": 160,
+      "stretch_incremental_attendees": 250,
+      "contribution_math": "550 base direct attendees minus 390 historical =160. Stretch 640 minus 390 =250.",
+      "confidence": 0.7,
+      "priority_score": 1.7231,
+      "resources": "One lead, 8 hours/week; reps at roughly 3 hours/week. Assume 10 reps for 2 weeks then 20 for 4 weeks, 80% active: 10 x 2 x 0.8 + 20 x 4 x 0.8 = 80 active rep-weeks. Required average: 80 x 12.5 = 1,000 initial registrations. Budget includes training, collateral, sessions and verified-outcome incentives.",
+      "window": "D-45 to D-3, after launch prerequisites pass; first 10 reps form a 14-day pilot, with D-35 interim check and D-31 first full review",
+      "critical_variables": [
+        "Active ambassador share",
+        "Distinct registrations per active ambassador",
+        "Audience quality",
+        "Forecast attendance per registrant"
+      ],
+      "test": "Run a 14-day pilot with 10 reps and at least 100 valid external registrations. Minimum sample and economic/quality gates must all pass. At the assumed 80% active and 12.5 registrations per active rep-week, the pilot produces 200 registrations and permits at most INR 14,300 counted cost at the CPA gate; the full INR 15,000 cap requires at least 210 registrations.",
+      "scale": "At least 80% active, median at least 10 valid registrations per active rep per week, aggregate pace sufficient for 12.5 registrations per active rep-week over the assumed ramp, and projected direct CPA at most INR 130 using 55% attendance. Median alone does not establish the volume target.",
+      "change": "If output is concentrated in a few representatives, coach or replace inactive representatives instead of adding headcount.",
+      "stop": "Stop a representative after two consecutive zero-output weeks; freeze expansion if projected direct CPA>₹170 after 100 valid registrations.",
+      "early_signal": "Active share and aggregate registrations per active rep-week, with median productivity as a distribution check; recruited headcount alone is not capacity.",
+      "risk": "Expanding campuses lowers lead quality; registrations can be duplicated with partnerships.",
+      "response": "Keep first acquisition source fixed and separate club/representative cohorts where feasible. Reforecast when the active roster, ramp or aggregate pace cannot support the target.",
+      "pilot_budget_kind": "maximum_authorized_cost"
+    },
+    {
+      "id": "S04",
+      "rank": 4,
+      "name": "Registration completion",
+      "campaign_ids": [
+        "C01",
+        "C04",
+        "C05"
+      ],
+      "owner_role": "Conversion lead",
+      "concept": "Test registration friction fixes and a limited, eligible follow-up sequence for interested people who have not registered.",
+      "why": "The source has 700 identified nonregistrants, including 115 identified form starters without a recorded opt-out. These identify a problem to investigate, not a promise of recoverable future registrations.",
+      "budget_inr": 20000,
+      "pilot_budget_inr": 5000,
+      "stretch_budget_inr": 20000,
+      "base_incremental_attendees": 70,
+      "stretch_incremental_attendees": 120,
+      "contribution_math": "Base 100 genuinely incremental registrations×70% attendance =70. Stretch 150×80%=120. These registrations retain their original acquisition source.",
+      "confidence": 0.45,
+      "priority_score": 1.575,
+      "resources": "One conversion lead, 6 hours/week, with a fixed experiment assignment and an opt-out suppression list.",
+      "window": "D-30 to D-5; 7–14-day tests",
+      "critical_variables": [
+        "Eligible nonregistrant pool",
+        "Completion lift versus holdout",
+        "Opt-outs",
+        "Incremental registration cost"
+      ],
+      "test": "Randomize contact-eligible nonregistrants and retain a 20% holdout. Require at least 100 control and 400 treatment observations; otherwise report insufficient evidence. Essential group and event information is identical across arms; randomize only the additional private intervention and monitor spillover.",
+      "scale": "Completion lift at least 10 percentage points with an uncertainty interval excluding zero, projected incremental registrations supporting +100 base or +150 stretch, cost per incremental registration at most INR 200, and no opt-out contact violations. Under the residual-cohort model, required lift is at least 15.43/19.53 percentage points before contact-eligibility exclusions.",
+      "change": "If starts rise but completed registrations do not, inspect the specific failing step; revise one field, message or error at a time.",
+      "stop": "Stop the variant if completion falls by≥5 points or any opted-out person is targeted; mark lift uncertain if the sample is too small.",
+      "early_signal": "Completed registrations per eligible person, plus step abandonment and delivery failures.",
+      "risk": "Counting registrations that would have happened anyway; overlapping with acquisition and attendance activation.",
+      "response": "Keep a control group and count each contribution once. Targeted residual pools are 810 base and 960 stretch before eligibility checks, with at most 648/768 treated at 80%. A rolling experiment must document its actual eligible enrollment cohort. Lower the contribution when eligible volume and observed lift cannot support +100/+150 registrations.",
+      "pilot_budget_kind": "maximum_authorized_cost"
+    },
+    {
+      "id": "S05",
+      "rank": 5,
+      "name": "Attendance activation",
+      "campaign_ids": [
+        "C01",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "owner_role": "Attendance lead",
+      "concept": "Help registered students choose a programme, confirm an arrival window and coordinate with friends; send eligible reminders with clear travel and check-in information.",
+      "why": "575 confirmed external registrants had no verified attendance in the source. The reasons are unknown.",
+      "budget_inr": 40000,
+      "pilot_budget_inr": 10000,
+      "stretch_budget_inr": 40000,
+      "base_incremental_attendees": 120,
+      "stretch_incremental_attendees": 160,
+      "contribution_math": "Base 120 additional attendees among the post-recovery 3200 registrants; stretch 160 among 3600. No new registrations are counted.",
+      "confidence": 0.5,
+      "priority_score": 1.5,
+      "resources": "One attendance lead, 8 hours/week; club captains support group plans. Five core leads total 36 campaign hours/week plus 4 hours/week for shared analytics.",
+      "window": "D-14 to event close; baseline information is available to everyone",
+      "critical_variables": [
+        "Arrival-plan completion",
+        "Confirmation recency",
+        "Day-level capacity",
+        "Actual show-up uplift"
+      ],
+      "test": "Randomize enhanced activation among eligible registrants, retaining 20% control who still receive essential information. Require at least 200 control and 800 treatment observations for the proxy review and retain assignment through verified attendance. Essential group and event information is identical across arms; randomize only the additional private intervention and monitor spillover.",
+      "scale": "At least 200 control and 800 treatment observations plus arrival-plan completion lift of at least 10 percentage points, without higher opt-outs, permit a controlled rollout. This does not validate attendance lift; retain +120/+160 as explicit forecast assumptions until verified treatment-versus-control outcomes exist.",
+      "change": "If confirmations are high but arrival plans are low, test clearer timing and travel information; if a day reaches 90% capacity, redirect bookings.",
+      "stop": "Stop extra reminders if opt-outs exceed 3% or complaints suggest over-contacting; pause admissions for any capacity limit breach.",
+      "early_signal": "Arrival-plan completion and group confirmations are proxies; attendance is observed only at verified check-in.",
+      "risk": "Confusing intent with attendance or attributing all show-up improvements to messages.",
+      "response": "If every post-completion registrant is eligible, 80% treatment gives 2,560 base or 2,880 stretch participants. Additional attendance of 120/160 requires 4.6875/5.5556 percentage points of treatment lift. Eligibility exclusions increase the required lift. Recompute the treatment pool when completion or acquisition forecasts change.",
+      "pilot_budget_kind": "maximum_authorized_cost"
+    }
+  ],
+  "prioritization": {
+    "formula": "Expected incremental attendees×subjective confidence÷committed budget in ₹1000",
+    "interpretation": "A practical prioritization score, not causal ROI. Confidence is a judgment, not a statistical probability. Use dependency and capacity gates alongside the score. Partnerships and referrals are a near tie; their small score difference is not statistical evidence. Round the unchanged completion score 1.575 to 1.58 for display.",
+    "rank_order": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ]
+  },
+  "incremental_bridge": {
+    "historical_attendees": 2050,
+    "base_strategy_additions": [
+      365,
+      275,
+      160,
+      70,
+      120
+    ],
+    "base_lost_paid_creator_attendees": -515,
+    "base_walkin_change": -25,
+    "base_total": 2500,
+    "stretch_strategy_additions": [
+      515,
+      425,
+      250,
+      120,
+      160
+    ],
+    "stretch_lost_paid_creator_attendees": -515,
+    "stretch_walkin_change": -5,
+    "stretch_total": 3000,
+    "interpretation": "A scenario bridge against a historical reference, not measured causal lift. It conservatively removes every historical Paid Social and Creator Partners attendee when their base budgets are removed."
+  },
+  "overlap_rules": [
+    "Count distinct external person_id across the entire event, not rows or daily attendee sums.",
+    "Assign one recorded acquisition source to each new identity. Returning or already acquired people cannot be counted as new referral acquisitions.",
+    "Apply registration completion after the acquisition forecast. Its 100/150 registrations are additions to 3100/3450, not additions to 3200/3600.",
+    "Apply attendance activation after registration recovery. Its 120/160 people are otherwise nonattending registrants; no new registrations are added.",
+    "Report campaign acquisition attribution separately from experimental tactic contribution. The same final attendee can have one acquisition source and an activation assist, but adds only one to the event total.",
+    "Report walk-ins separately; unknown attribution does not mean zero acquisition cost.",
+    "The headline 80% registration and 75%/80% attendance rates already include completion and activation. Use the source-level formula or the equivalent headline funnel, and do not add the intervention contributions again."
+  ],
+  "deprioritized": [
+    {
+      "name": "Paid Social",
+      "decision": "No base budget; consider a small pilot only from reserve after better targeting evidence.",
+      "reason": "Historical ₹273.53 per attendee and 50% registrant attendance."
+    },
+    {
+      "name": "Creator Partners",
+      "decision": "Reject large fixed-fee creator contracts for this plan.",
+      "reason": "Historical ₹337.14 per attendee and 50% registrant attendance."
+    },
+    {
+      "name": "Unbounded referral rewards",
+      "decision": "Reject uncapped rewards and rewards for duplicate registrations.",
+      "reason": "Can spend budget without additional unique attendance."
+    }
+  ],
+  "release_gates": {
+    "D-35": "Early club/representative pace check on 9 January 2027; referral launch only after at least 300 eligible registered referrers exist. Launch prerequisites must already have passed at D-45; the full 14-day club/representative review is D-31, 13 January, conditional on sample, economic and quality gates.",
+    "D-21": "At least 1600 cumulative registrations or revise the 2500 target and reallocate reserve using channel conversion evidence.",
+    "D-7": "At least 2800 cumulative registrations and a plausible path to 3200 by D-1; arrival-plan metrics support continued activation.",
+    "stretch": "Only show 3000 as an achievable stretch if identified-prospect pace supports 4500, registrations support 3600, early attendance proxies improve, and capacity permits. No unlimited linear budget scaling. The +500 versus base comprises +150 partnerships, +150 referrals, +90 ambassadors, +50 completion, +40 activation and +20 walk-ins. The extra INR 20,000 funds only the added partnership/referral allocation; other gains require better productivity or conversion."
+  },
+  "dashboard_requirements": [
+    "Separate 2025 historical replay from 2027 planning assumptions.",
+    "End-of-day IST snapshots apply only records and target versions available by that date.",
+    "Show unique external registrants, latest confirmed status, actual verified visitors, forecast visitors, net spend, budget remaining and source attribution separately.",
+    "Show planned budgets and scenario forecasts independently of actual ledger spend.",
+    "Negative marketing entries are credits on posting dates; later credits cannot appear in earlier snapshots.",
+    "Before the event, zero observed attendance is expected; a forecast is not an actual.",
+    "Task changes persist, and budget or metric changes recalculate affected outputs."
+  ],
+  "ai_demo": {
+    "question": "Which campaign should we investigate first?",
+    "evidence": "Using the historical final snapshot, Creator Partners cost ₹59, 000 for 175 attributed attendees (₹337.14); Paid Social cost ₹93, 000 for 340 (₹273.53). Both had 50% registration-to-attendance conversion.",
+    "followup": "Would moving ₹10, 000 to referrals guarantee more attendance?",
+    "answer": "No. Historical average costs favor referrals, but marginal capacity, overlap and causal effects are unknown. Propose a capped test, explain the assumptions and update a scenario instead of promising a result.",
+    "execution": "Illustrative workflow: compare dated current evidence, explain uncertainty and propose a capped pilot, preview a task with title/owner/due date/rationale, and save only after user confirmation. At deck review the demonstrated assistant uses fixed rules and calculated data; live-model verification is not claimed.",
+    "uncertainty_question": "Why did Creator Partner registrants not attend?",
+    "uncertainty_answer": "The data shows a drop-off but contains no reason survey or controlled intervention. Suggest hypotheses to test and specify the missing evidence.",
+    "changed_data_test": "Edit a supported campaign metric or budget, refresh the dashboard, and ask the same question. The answer must use the new state and identify its source."
+  },
+  "limitations": [
+    "All supplied history is synthetic and is not a real experiment.",
+    "Chennai context is sourced; audience sizes, access, budget, future dates, staffing, capacity and intervention lift are assumptions.",
+    "The new scenario changes channel mix substantially; historical average CPA does not establish marginal scalability.",
+    "No data establishes why a registrant failed to attend.",
+    "The model counts expected distinct visitors, not ticket revenue or profit.",
+    "A repeat attendee across two days counts once in the event total.",
+    "The forecast depends on opt-out eligibility, experiment sample size, team capacity and venue admission constraints.",
+    "The 3000 stretch requires both better acquisition throughput and better attendance conversion; it is not a guaranteed forecast.",
+    "The student proposition has not been validated through interviews: programme, entry price, calendar, permissions and venue are launch prerequisites, not established facts.",
+    "The 600-seed referral model and 80-active-rep-week ambassador ramp are explicit delivery assumptions, not measured historical outcomes.",
+    "Essential group information is identical across private-intervention holdouts; spillover can weaken causal interpretation, and whole-club tests require group-level analysis.",
+    "At deck review the demonstrated assistant uses fixed rules and calculated current data; a configured provider credential is not evidence of live-model verification.",
+    "The portable app targets Vercel with PostgreSQL persistence. A local preview or build does not prove public deployment; the README records the verified URL, reviewer access and checks actually completed."
+  ],
+  "slide_outline": [
+    {
+      "number": 1,
+      "title": "2,500 visitors need 95% more identified prospects from retained channels",
+      "subtitle": "Chennai · 45-day campaign · Prem R",
+      "content": [
+        "Historical 2,050 visitors versus 2,200 target; INR 274,000 spent. There are 875 total registered nonattendees, including 575 confirmed registrants without verified attendance.",
+        "Paid Social and Creator Partners used 55.5% of spend for 26.8% of campaign-attributed attendees; the attendance share excludes 125 walk-ins.",
+        "Retained-source show-up is 1,410 / 1,770 = 79.7% rounded; the base tests 75% while retained-source identified prospects rise from 2,050 to 4,000 (+95.1%).",
+        "CEG Arts Society/Tech Forum, Loyola clubs and MCC associations are proposed access routes. Base identified targets: clubs 1,100; new friends 900; representatives 1,460; maintenance 540.",
+        "Base: 16,000 estimated unique reach x 25% identified x 80% registered x 75% attend + 100 walk-ins = 2,500. Stretch: 18,000 x 25% x 80% x 80% + 120 = 3,000.",
+        "The 20-campus/20,000-student audience and all future rates are assumptions. Planning ceilings are 3,200 unique visitors across the event and 2,200 per day, not cumulative issued-pass limits.",
+        "Validate programme, entry price, calendar, access and venue before launch; no free-entry or booked-partnership claim."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Five bets turn individual interest into a coordinated festival visit",
+      "content": [
+        "Three acquisition experiences: club captain plan, verified friend invite and campus signup clinic. Two later interventions: finish the form and choose day/group.",
+        "Delivery assumptions: 40 active clubs; 600 eligible seeds x 50% active x 3 new friends = 900; 10 reps x 2 weeks then 20 x 4 weeks, 80% active, gives 80 active rep-weeks x 12.5 registrations = 1,000.",
+        "Partnerships INR 75k / +365; referrals INR 50k / +275; ambassadors INR 65k / +160; completion INR 20k / +70; activation INR 40k / +120. Maintain organic/community at INR 30k; reserve INR 20k.",
+        "Bridge: 2,050 + 990 proposed gains - 515 removed paid/creator attendees - 25 walk-ins = 2,500. This is a planning comparison, not causal lift.",
+        "Rank by added visitors x judgmental confidence / budget; partnerships and referrals are a near tie. One source per person; overlays count once.",
+        "Stretch adds INR 10k each to partnerships/referrals after gates; other attendance gains require improved conversion/productivity."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Each release of budget follows a test, a decision and a saved action",
+      "content": [
+        "Each strategy has critical variables, scale/change/stop thresholds, minimum samples and cost ceilings.",
+        "D-45 launch prerequisites; D-35 early pace check and referral launch only if at least 300 eligible seeds; D-31 first full 14-day club/representative review.",
+        "Review every 48 hours; D-21 requires 1,600 registrations and D-7 requires 2,800, with a plausible path to 3,200. Reforecast when evidence fails.",
+        "Projected CPA counts cash spent, unpaid commitments and expected unpaid rewards once; completion and activation retain 20% controls receiving identical essential information.",
+        "Illustrative workflow: compare evidence, explain uncertainty/propose a pilot, preview task, confirm/save. Fixed-rule calculated assistance is demonstrated; live-model verification is pending.",
+        "Sensitivity: 2,500 base; 2,300 at historical show-up; 2,200 at 3,500 identified prospects; 2,025 if both shortfalls occur."
+      ]
+    }
+  ],
+  "experiment_math": {
+    "status": "Future experiment design and planning assumptions; the supplied synthetic history has no randomized intervention outcomes.",
+    "holdout_fraction": 0.2,
+    "treatment_fraction": 0.8,
+    "contact_eligibility": "Check eligibility and suppress opt-outs before assignment. No recorded opt-out does not establish permission to contact. Keep essential group/event information identical across treatment and control; randomize only the additional private intervention. If testing a whole-club programme, use group-level assignment and analysis accounting for clustering rather than treating person counts as independent evidence.",
+    "completion": {
+      "minimum_control_observations": 100,
+      "minimum_treatment_observations": 400,
+      "targeted_campaign_ids": [
+        "C04",
+        "C05",
+        "C01"
+      ],
+      "residual_nonregistrants_before_eligibility": {
+        "base": 810,
+        "stretch": 960
+      },
+      "non_targeted_organic_community_residual": {
+        "base": 90,
+        "stretch": 90
+      },
+      "maximum_treated_if_all_residual_people_eligible": {
+        "base": 648,
+        "stretch": 768
+      },
+      "required_incremental_registrations": {
+        "base": 100,
+        "stretch": 150
+      },
+      "required_lift_fraction_at_maximum_residual_treatment": {
+        "base": 0.15432098765432098,
+        "stretch": 0.1953125
+      },
+      "incremental_registration_formula": "N_treated * (completion_rate_treatment - completion_rate_control)",
+      "attendance_fraction_of_incremental_registrations": {
+        "base": 0.7,
+        "stretch": 0.8
+      },
+      "cohort_definition": "The residual endpoint model is one planning interpretation. A rolling experiment may enroll future organic converters, so it must use its documented eligible cohort at enrollment and a common observation window rather than automatically using the endpoint residual.",
+      "gate": "Require at least a 0.10 completion-rate difference with an uncertainty interval excluding zero, and sufficient eligible treatment volume to support the target incremental registrations at no more than INR 200 each. Otherwise reforecast."
+    },
+    "activation": {
+      "minimum_control_observations": 200,
+      "minimum_treatment_observations": 800,
+      "post_completion_registrants": {
+        "base": 3200,
+        "stretch": 3600
+      },
+      "treated_if_all_registrants_eligible": {
+        "base": 2560,
+        "stretch": 2880
+      },
+      "required_incremental_attendees": {
+        "base": 120,
+        "stretch": 160
+      },
+      "required_attendance_lift_fraction_if_all_registrants_eligible": {
+        "base": 0.046875,
+        "stretch": 0.05555555555555555
+      },
+      "incremental_attendance_formula": "0.8 * eligible_post_completion_registrants * (attendance_rate_treatment - attendance_rate_control)",
+      "proxy_gate": "A 0.10 arrival-plan improvement permits controlled rollout after the sample and opt-out gates pass. It does not establish attendance lift. Preserve the holdout through verified attendance.",
+      "eligibility_note": "The stated required lifts assume all post-completion registrants are eligible. A smaller treatment pool requires a larger lift."
+    },
+    "pilot_costs": {
+      "formula": "(cash_spent + unpaid_commitments + expected_unpaid_reward_liability) / (valid_unique_registrations * assumed_attendance_rate)",
+      "count_costs_once": "Count cash spent, unpaid commitments and expected unpaid reward liability once. A paid item must not remain an unpaid commitment; exclude rewards already included in spend or unpaid commitments from the separate reward-liability term.",
+      "minimum_review_registrations": 100,
+      "minimum_full_cap_formula": "ceil(pilot_cost_cap / (assumed_attendance_rate * scale_cpa_ceiling))",
+      "caps_are_not_actual_spend": true,
+      "gates": [
+        {
+          "strategy_id": "S01",
+          "pilot_cost_cap_inr": 15000,
+          "assumed_attendance_rate": 0.75,
+          "scale_cpa_ceiling_inr": 110,
+          "maximum_projected_cost_at_100_registrations_inr": 8250,
+          "minimum_registrations_at_full_cap": 182
+        },
+        {
+          "strategy_id": "S02",
+          "pilot_cost_cap_inr": 10000,
+          "assumed_attendance_rate": 0.75,
+          "scale_cpa_ceiling_inr": 105,
+          "maximum_projected_cost_at_100_registrations_inr": 7875,
+          "minimum_registrations_at_full_cap": 127
+        },
+        {
+          "strategy_id": "S03",
+          "pilot_cost_cap_inr": 15000,
+          "assumed_attendance_rate": 0.55,
+          "scale_cpa_ceiling_inr": 130,
+          "maximum_projected_cost_at_100_registrations_inr": 7150,
+          "minimum_registrations_at_full_cap": 210
+        }
+      ],
+      "release_rule": "The minimum sample, economic and quality gates must all pass. A larger sample does not authorize spending beyond the pilot cap."
+    },
+    "reforecast": {
+      "delta_R": "Projected incremental completion registrations, based on eligible treatment count times treatment-minus-control completion rate.",
+      "delta_a": "Assumed or measured treatment-minus-control attendance rate as a fraction; before the event it remains an assumption.",
+      "base_formula_all_registrants_eligible": "min(3200, 2210 + 0.70 * delta_R + 0.80 * (3100 + delta_R) * delta_a + 100)",
+      "stretch_formula_all_registrants_eligible": "min(3200, 2600 + 0.80 * delta_R + 0.80 * (3450 + delta_R) * delta_a + 120)",
+      "base_inputs": {
+        "delta_R": 100,
+        "delta_a": 0.046875,
+        "visitors": 2500
+      },
+      "stretch_inputs": {
+        "delta_R": 150,
+        "delta_a": 0.05555555555555555,
+        "visitors": 3000
+      },
+      "eligibility_adjustment": "Replace the parenthesized registration total with the eligible post-completion registration count when exclusions apply.",
+      "acquisition_update": "Recalculate direct attendees and initial registrations when acquisition evidence changes. Historical results calibrate assumptions and do not measure future causal acquisition effects.",
+      "double_count_boundary": "The headline registration and attendance rates already include both interventions. Count each final visitor once and do not add intervention contributions to the headline funnel again.",
+      "capacity_note": "The 3,200 unique-visitor ceiling does not replace day-level or concurrent-capacity checks."
+    }
+  }
+}

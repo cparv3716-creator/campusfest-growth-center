@@ -1,0 +1,2 @@
+import { apiError, effectiveSource, loadWorkspace } from '../workspace';
+export async function GET(){try{const{state,revision,updatedAt}=await loadWorkspace();return new Response(JSON.stringify({revision,updatedAt,source:effectiveSource(state),campaignSettings:state.campaignSettings,initiatives:state.initiatives,tasks:state.tasks,scenarios:state.scenarios},null,2),{headers:{'Content-Type':'application/json','Content-Disposition':'attachment; filename="campusfest-workspace.json"','Cache-Control':'no-store'}});}catch(e){return apiError(e);}}
